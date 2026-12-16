@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/zendesk/sdk_analytics_kit_ios",
       "state" : {
-        "revision" : "6e9ecf9fb627a4d1d72811e9df19adf1a68a2492",
-        "version" : "1.2.0"
+        "revision" : "715cf38a65079964b316070a2e3cfe4dfc3ad031",
+        "version" : "1.3.0"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/zendesk/sdk_conversation_kit_ios",
       "state" : {
-        "revision" : "7d717f85327eb1b40fc11385984b2e4b63747a69",
-        "version" : "15.2.0"
+        "revision" : "03d283d98305944ab4f127b36bdc4ca8d05de62f",
+        "version" : "15.3.0"
       }
     },
     {
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/zendesk/sdk_guide_kit_ios",
       "state" : {
-        "revision" : "baa3ce6d4ad6e7357365cee5ef2c50b73e9c17e8",
-        "version" : "2.13.0"
+        "revision" : "bc22b5b84fd03f1d6488539cf61a4d188355bb58",
+        "version" : "2.14.0"
       }
     },
     {
@@ -70,7 +70,7 @@
       "location" : "https://github.com/zendesk/sdk_messaging_ios/",
       "state" : {
         "branch" : "main",
-        "revision" : "156ab5c7602dc8cc75b748170ad5672da6a59158"
+        "revision" : "a75982b15a9b052b79c63c01f0a4cd4dc54d6b08"
       }
     },
     {
@@ -87,8 +87,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/zendesk/sdk_storage_ios",
       "state" : {
-        "revision" : "0e321996c3def6e317a5436901371e4104b68c52",
-        "version" : "1.8.0"
+        "revision" : "9b866d198f68af07d10aa63388aa1a4ef97b4874",
+        "version" : "1.9.0"
       }
     },
     {
@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/zendesk/sdk_ui_components_ios",
       "state" : {
-        "revision" : "1779d8c0a5803c614a8b0b6a313d4b7c5d647dbb",
-        "version" : "15.2.0"
+        "revision" : "17695500718b07ddb1eb36ca0dc70b7ef16839cb",
+        "version" : "16.0.0"
       }
     },
     {
@@ -105,8 +105,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/zendesk/sdk_zendesk_ios",
       "state" : {
-        "revision" : "6b38930168120e0510120fba2a8d0a90e7db9ba0",
-        "version" : "3.20.0"
+        "revision" : "66f5b5958886a41342b09ee21bcd41b66c87c574",
+        "version" : "3.21.0"
       }
     }
   ],
